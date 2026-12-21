@@ -5,4 +5,4 @@ an extractive draft reply, and an auto-handle vs escalate decision with a stated
 
 The retrieval index here is a small sample of 800 public Twitter customer-support pairs (Kaggle "Customer Support on Twitter"),
 @handles replaced by @user, links by [link], greeting first names scrubbed heuristically (some may be missed). Not for redistribution.
-Accuracy, baselines, limitations and the evaluation story live in the main project repository: <MAIN_REPO_URL>.
+Accuracy, baselines, limitations and the evaluation story live in the main project repository: <https://github.com/ANISHAKHADE/spotifycares-triage-copilot/>.
